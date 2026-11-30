@@ -95,7 +95,6 @@ that moves each (when there is one) and the files that name them.
 | `~/.raea/storage-log.jsonl` | `RAEA_STORAGE_LOG` | apps/app/host/storage/trash.ts |
 | `~/.raea/storage-used.json` | `RAEA_STORAGE_USED` | apps/app/host/storage/back.ts |
 | `~/.raea/storage.json` | `RAEA_STORAGE_FILE` | apps/app/host/storage/plan.ts, apps/app/host/storage/service.ts |
-| `~/.raea/target` |  | runtime/goal-plan/src/lib.rs |
 | `~/.raea/taste` | `RAEA_TASTE` | apps/app/host/rules.ts, apps/app/host/taste.ts, engine/cli/src/spec.rs |
 | `~/.raea/taste/corrections.jsonl` |  | apps/app/host/rules-asks.ts, apps/app/host/rules-file.ts, apps/app/host/taste.ts |
 | `~/.raea/taste/taste.ts` |  | engine/cli/src/guide.rs |
@@ -157,8 +156,8 @@ sections?: Array<Section>, deliver?: Array<Deliverable>, references?: Array<Refe
  */
 story?: unknown, 
 /**
- * a scene, kit or shot made to a frozen plan and held to the review loop (docs/make.feature): `scene()`, `kit()`
- * or `shot()` from "raea/brief"; `raea make status` decides when it's done
+ * a scene, kit or shot made to a frozen plan and held to the review loop (docs/goal.feature): `scene()`, `kit()`
+ * or `shot()` from "raea/brief"; `raea goal check` decides when it's done
  */
 make?: Make, };
 export type Section = { heading: string, text: string, };
@@ -527,7 +526,7 @@ timeout?: number,
  */
 file?: string, 
 /**
- * words that must be true of the work, judged by a fresh critic (`raea make judge`), never by the agent that did it
+ * words that must be true of the work, judged by a fresh critic (`raea goal judge`), never by the agent that did it
  */
 says?: string, };
 ```

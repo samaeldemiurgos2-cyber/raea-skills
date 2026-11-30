@@ -80,11 +80,11 @@ No input.
 
 Access: PAGE.
 
-Read the project's plan, plan.org at the top of its folder (Org mode): its open tasks under their stage headings, each with its id, keyword (one of the plan's own #+TODO: words), priority, tags, dates, progress, the feed item it stands on and who has it, and how many are closed. full: the whole file as well. Read it before you plan or change a task; the ids are how the other plan tools name tasks.
+Read the project's plan, brief.ts's `plan`: its open tasks under their stage headings, each with its id, keyword (one of the plan's keywords), priority, tags, dates, progress, the feed item it stands on and who has it, and how many are closed. full: the whole plan as well. Read it before you plan or change a task; the ids are how the other plan tools name tasks.
 
 | input | | |
 |---|---|---|
-| `full` | optional | the whole plan.org text as well: closed tasks, notes, checkboxes |
+| `full` | optional | the whole plan as well: closed tasks, notes, checkboxes |
 
 ## plan_add
 
@@ -100,7 +100,7 @@ Add tasks to the project's plan, in order: before work of more than one step, it
 
 Access: PAGE.
 
-Change tasks in the project's plan by id: set its keyword (one of the plan's #+TODO: words; where an open task stands is read from its item and the work on it, so it needn't be marked as you go), tick a checkbox (check: its place, 0 first) or add one, change its words, priority, tags, dates, item or who has it, add a note, move it, or remove it (a mistake only: drop work that no longer applies with plan_close). Answers with the open tasks.
+Change tasks in the project's plan by id: set its keyword (one of the plan's keywords; where an open task stands is read from its item and the work on it, so it needn't be marked as you go), tick a checkbox (check: its place, 0 first) or add one, change its words, priority, tags, dates, item or who has it, add a note, move it, or remove it (a mistake only: drop work that no longer applies with plan_close). Answers with the open tasks.
 
 | input | | |
 |---|---|---|
