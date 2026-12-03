@@ -359,10 +359,10 @@ Flags: `--at` (1).
 Access: HEADLESS. Arguments besides flags: any number.
 
 ```
-raea make component list [WORDS] | raea make component add NAME ... [--shared] [--force]   (a ready component or set copied into components/, or the workspace's shared/components/ with --shared, yours to change; WORDS search the library by use: text/reveal, "count up")
+raea make component list [WORDS] [--json] | raea make component show NAME [--json] | raea make component add NAME ... [--shared] [--force]   (a ready component or set copied into components/, or the workspace's shared/components/ with --shared, yours to change; WORDS search the library by use and by how people ask: text/reveal, "count up", "chat input", template; show tells one in full: what it draws, when to use it and when not, its props)
 ```
 
-Flags: `--force`, `--shared`.
+Flags: `--force`, `--json`, `--shared`.
 
 ## raea brand
 

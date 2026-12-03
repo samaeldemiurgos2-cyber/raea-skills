@@ -100,6 +100,7 @@ task needs.
 | anything, built as components that fit together: what each one owns, where each kind gets made (TSX, solids, a generator, Blender, Godot, Rust), materials and shaders as components, shadcn's components on screens, registries | [components.md](components.md) |
 | a cut of real footage: takes cut by words, faces framed, captions, cuts to a song | [footage.md](footage.md) |
 | motion graphics and type: cards, stats, logos, end cards | [graphics.md](graphics.md) |
+| a template, an effect, a preset, "something from remocn or snapcn", or a branded UI animation (a chat box or composer, a terminal, an AI prompt): run `raea make component list WORDS` first, read the hit's when-to-use and props with `raea make component show NAME`, then `add` it; build new only when nothing fits | [components.md](components.md) ("A template, an effect, a branded screen: the library first") |
 | a short product film (a launch, a demo, a brand film) made like a good film of its kind, or one you were handed ("make me one like this") | the video-decompiler skill, installed beside this one by raea's installer and plugin (not in the plugin directory's edition) |
 | sound: voice, beds, foley, music for picture, the mix | [sound.md](sound.md) |
 | a 3D scene: lights, materials, models, people, rooms, splats; three.js or React Three Fiber work | [3d.md](3d.md) |
