@@ -289,6 +289,10 @@ come from community skills and docs and weren't checked in raea, so confirm the 
   `raea show --title "Orientation: three picks" --question "Which narrator?" --choice Henry --preview henry.mp3
   --choice Measured --preview measured.mp3 --question "Graybox the script?" --preview film.script.ts --choice Yes
   --choice "Not yet"`. Put the choice you suggest first. Never post each option, sample or question as its own item.
+  When the person is to pick one of several versions, each its own files, use `raea show --choose "Warm grade" A.png
+  B.png --choose "Cool grade" C.png --recommend 2`: 2 to 6 options, each named with its files after it. `--recommend`
+  marks the one you'd pick, and nothing is picked for them. Their pick comes back as `{"kind":"answer","choice":"Cool
+  grade"}`; carry on with it.
   While the raea app is installed, never open a render, a still, a contact sheet or a question in Preview or a
   browser: show it. raea's hook (`raea skills install --agent A` adds it
   to any of them) stops such an open once and names the `raea show` command; run the same command again only when the
@@ -297,6 +301,12 @@ come from community skills and docs and weren't checked in raea, so confirm the 
   next tool call and keeps your turn from ending until you have it (where there is no hook, follow the file with
   `tail -n0 -F FILE` or your harness's monitor). Answer each: it may change what you're doing. Without the app,
   `raea show` opens the file in the Mac's own viewer and says so; take the person's notes as text then.
+- A team's raea cloud workspace has its own MCP server, so a coding agent can work in it as a member: see what waits
+  on it, answer stops assigned to it (never Spend, which is a person's), start a project from a workflow with who signs
+  off and who's in the loop, and show work. Connect it once with `claude mcp add --transport http raea
+  https://api.raea.cloud/v1/mcp` (another agent: that URL as a streamable HTTP MCP server); it signs in as the
+  person in the browser and names you to the team as "Claude Code (their email)". The start screen of an empty
+  workspace copies the same line.
 - When one picture holds several things (a contact sheet, a side by side, a before and after, a grid of props or
   characters), label each instead of naming them by position in the title or your message. A label is a tag of a few
   words that stands beside the picture, never on it, and points at its place when the person's pointer is on it; give
