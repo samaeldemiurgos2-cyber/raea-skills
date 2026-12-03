@@ -346,6 +346,10 @@ rounds?: number,
  */
 cut?: CutGoal, 
 /**
+ * a playable job's game, networks and orientation (playable.rs)
+ */
+playable?: PlayableGoal, 
+/**
  * what the job shows but never delivers, relative to the brief (pictures, render tests, examples): each a file or a
  * `dir/` (review/ and previews/ when left out). Deliverables are what it hands over; previews are how it got there
  */
@@ -360,7 +364,7 @@ packs?: { [key in string]: boolean },
  * their declarations (id, text, over, at) reach Rust
  */
 checks?: Array<unknown>, };
-export type GoalKind = "scene" | "kit" | "shot" | "cut" | "rules";
+export type GoalKind = "scene" | "kit" | "shot" | "cut" | "rules" | "playable";
 export type GoalSource = "customer" | "reference";
 export type GoalDialValue = number | string;
 export type GoalDial = GoalDialValue | { value: GoalDialValue, source?: GoalSource, 
@@ -539,6 +543,33 @@ about?: string,
  * the person's answer, as they gave it, and who gave it: until then the job can't be done
  */
 answer?: string, by?: string, };
+export type PlayableGoal = { 
+/**
+ * the game's TSX, relative to the brief: it renders as the video ad and exports as the playable
+ */
+game: string, 
+/**
+ * the files' name ([a-z0-9_], `NAME-NETWORK.html`); the game's file name when left out
+ */
+name?: string, 
+/**
+ * the networks it ships to (applovin, unity, google, meta, moloco, mintegral, tiktok, liftoff); all of them when
+ * left out. The preview page is always made: it's what the review plays
+ */
+networks?: Array<string>, 
+/**
+ * both unless the brief says one: Unity, AppLovin, Moloco and Mintegral want both
+ */
+orientation?: PlayableOrientation, 
+/**
+ * [least, most] seconds of play before the end card (15 to 60 by default)
+ */
+seconds?: [number, number], 
+/**
+ * the same game rendered as the video ad too, as out/cuts/NAME_9x16.mp4 (PA17)
+ */
+video?: boolean, };
+export type PlayableOrientation = "both" | "portrait" | "landscape";
 export type GoalRule = { 
 /**
  * a short name: [a-z0-9_], how status, the critic and NOTES.md name it
